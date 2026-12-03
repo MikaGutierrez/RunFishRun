@@ -25,7 +25,7 @@ public class Crab : Animation
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.tag == "ChillCrabZone" && OnChillZone == false && Claws.GetComponent<CrabClaws>().HaveAFish == false && YeldWork == false && CanEscape == true)
+        if (collision.tag == "ChillCrabZone" && OnChillZone == false && Claws.GetComponent<Stack>().HaveAFish == false && YeldWork == false && CanEscape == true)
         {
             CanEscape = false;
             Escape = Random.Range(0, 4);
@@ -58,11 +58,11 @@ public class Crab : Animation
     void Update()
     {
 
-        if (YeldWork == false && Claws.GetComponent<CrabClaws>().HaveAFish == false)
+        if (YeldWork == false && Claws.GetComponent<Stack>().HaveAFish == false)
         {
             ChangeAnimationState(animationNames[0]);
         }
-        else if (YeldWork == false && Claws.GetComponent<CrabClaws>().HaveAFish == true)
+        else if (YeldWork == false && Claws.GetComponent<Stack>().HaveAFish == true)
         {
             ChangeAnimationState(animationNames[5]);
         }

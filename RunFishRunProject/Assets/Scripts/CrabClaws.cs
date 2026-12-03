@@ -7,7 +7,7 @@ public class CrabClaws : MonoBehaviour
     public bool HaveAFish;
     private void OnTriggerStay2D(Collider2D collision)
     {
-        if (collision.tag == "Player")
+        if (collision.tag == "Player" && HaveAFish == false)
         {
             HaveAFish = true;
         }
@@ -15,7 +15,7 @@ public class CrabClaws : MonoBehaviour
     }
     private void OnTriggerExit2D(Collider2D collision)
     {
-        if (collision.tag == "Player")
+        if (collision.tag == "Player" && HaveAFish == true)
         {
             HaveAFish = false;
         }

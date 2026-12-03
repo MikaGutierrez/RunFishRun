@@ -262,8 +262,8 @@ GameObject:
   m_Component:
   - component: {fileID: 5026193657683194316}
   - component: {fileID: 4362735074185227747}
-  - component: {fileID: 3023820794535119198}
   - component: {fileID: 161154953251762562}
+  - component: {fileID: 5674035479025202613}
   m_Layer: 0
   m_Name: CrabTP
   m_TagString: CrabTP
@@ -331,19 +331,6 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 1.1547961, y: 25.825352}
   m_EdgeRadius: 0
---- !u!114 &3023820794535119198
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1822516400896127511}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e0a49895d819c984488ab61f820b92c7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  HaveAFish: 0
 --- !u!61 &161154953251762562
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -389,6 +376,18 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 0.9569092, y: 10.017714}
   m_EdgeRadius: 0
+--- !u!114 &5674035479025202613
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1822516400896127511}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b450fff57f79146b0f0072ce192c68, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &2941228905804863124
 GameObject:
   m_ObjectHideFlags: 0

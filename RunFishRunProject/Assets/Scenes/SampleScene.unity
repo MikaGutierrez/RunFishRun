@@ -15142,12 +15142,11 @@ MonoBehaviour:
   StopPanel: {fileID: 1367759310}
   GameOverPanel: {fileID: 2120666065}
   Ghost: {fileID: 2867267559240589061, guid: 5064ba4c39ba1f649b6380eef7401483, type: 3}
-  TapUI: {fileID: 1244438766}
+  TapUI: {fileID: 2142590511}
   EffectDeath: {fileID: 1438596551}
   EffectGradient: {fileID: 1888527721}
-  Crabfloat: 0
-  TheClousestSeagull: {fileID: 0}
-  Seagullfloat: 0
+  StackIn: 0
+  currentStack: {fileID: 0}
 --- !u!212 &1788829851588050181
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -17405,7 +17404,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9102345556553684984}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: 0.344987, w: 0.9386075}
   m_LocalPosition: {x: -11.18, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -17415,7 +17414,7 @@ Transform:
   - {fileID: 5680269389096003473}
   - {fileID: 384962737968361813}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 40.362}
 --- !u!1 &5869605346851254940
 GameObject:
   m_ObjectHideFlags: 0
@@ -19883,10 +19882,10 @@ SceneRoots:
   - {fileID: 1333593312}
   - {fileID: 1154951219}
   - {fileID: 1223930616}
+  - {fileID: 2142590515}
   - {fileID: 1367759314}
   - {fileID: 2120666069}
   - {fileID: 577984656}
-  - {fileID: 2142590515}
   - {fileID: 4759726050370262487}
   - {fileID: 775430530}
   - {fileID: 350702102}

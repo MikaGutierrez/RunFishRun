@@ -72,23 +72,12 @@ public class CharacterMovement : Animation
     private bool GameOverBool = false;
     private bool SendedGhsot = false;
 
-    private bool StackIn = false;
-    //Крабы
-    private GameObject[] Crabs;
-    private GameObject TheClousestCrab;
-    private bool StackInCrab;
-    private float MaxCrabfloat = 1;
-    private float MinCrabfloat = 0;
-    public float Crabfloat = 0;
+    //Застрял
 
+    //public GameObject StuckInPlace;
+    public bool StackIn = false;
+    public Stack currentStack;
 
-    //Чайки
-    private GameObject[] Seagulls;
-    public GameObject TheClousestSeagull;
-    private bool StackInSeagull;
-    private float MaxSeagullfloat = 1;
-    private float MinSeagullfloat = 0;
-    public float Seagullfloat = 0;
 
     //Для звуков
     private bool FirstTimeOnGround;
@@ -135,6 +124,7 @@ public class CharacterMovement : Animation
             PlaySounds(audioClips[Random.Range(0, 5)], volume: 0.5f, p1: 0.8f, p2: 1.1f);
             StartCoroutine(GetALeg());
         }
+        /*
         if (collision.tag == "Crab")
         {
             StackIn = true;
@@ -145,6 +135,7 @@ public class CharacterMovement : Animation
             StackIn = true;
             StackInSeagull = true;
         }
+        */
         if (collision.tag == "Gum")
         {
             GumForce = 0.45f;
@@ -162,8 +153,10 @@ public class CharacterMovement : Animation
     void Start()
     {
         CollectblesCount = 0;
-        TapUI.SetActive(false);
-        Crabs = GameObject.FindGameObjectsWithTag("CrabTP");
+        Debug.Log(TapUI);
+        Debug.Log(TapUI.transform.GetChild(0).gameObject);
+        TapUI.transform.GetChild(0).gameObject.SetActive(false);
+        //Crabs = GameObject.FindGameObjectsWithTag("CrabTP");
         StopPanel.SetActive(false);
         GameOverPanel.SetActive(false);
         Time.timeScale = 1f;
@@ -174,9 +167,9 @@ public class CharacterMovement : Animation
 
     void FixedUpdate()
     {
-        Seagulls = GameObject.FindGameObjectsWithTag("SeagullTP");
+        //Seagulls = GameObject.FindGameObjectsWithTag("SeagullTP");
 
-        if (isGrounded == false && YeldWork == false && StackInCrab == false)
+        if (isGrounded == false && YeldWork == false && StackIn == false)
         {
             moveInput = Input.GetAxis("Horizontal");
             rb.velocity = new Vector2(moveInput * speed, rb.velocity.y);
@@ -193,14 +186,6 @@ public class CharacterMovement : Animation
 
     void Update()
     {
-        if (StackInCrab == true || StackInSeagull == true)
-        {
-            TapUI.SetActive(true);
-        }
-        else
-        {
-            TapUI.SetActive(false);
-        }
         //Звуки
         if (isGrounded == true && FirstTimeOnGround == false)
         {
@@ -219,66 +204,10 @@ public class CharacterMovement : Animation
         {
             FirstTimeOnGround = false;
         }
-        //Застрял в крабе
-        if (StackInCrab == true)
-        {
-            transform.eulerAngles = new Vector3(0, 0, 0);
-            if ((Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.D)) && YeldWork == false && (Input.GetKeyDown(KeyCode.A) || Input.GetKeyDown(KeyCode.D)))
-            {
-                Crabfloat += 0.5f;
-            }
-            else
-            {
-                Crabfloat = Crabfloat - Time.deltaTime;
-            }
 
-            transform.position = TheClousestCrab.transform.position;
-            if (MaxCrabfloat <= Crabfloat)
-            {
-                StackInCrab = false;
-                StackIn = false;
-                rb.velocity = Vector2.up * 30;
-                Crabfloat = 0;
-            }
-            if (MinCrabfloat >= Crabfloat)
-            {
-                Crabfloat = MinCrabfloat;
-            }
-
-        }
-        //Застрял в чайке
-        if (StackInSeagull == true)
-        {
-            transform.eulerAngles = new Vector3(0, 0,-29.274f);
-            if ((Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.D)) && YeldWork == false && (Input.GetKeyDown(KeyCode.A) || Input.GetKeyDown(KeyCode.D)))
-            {
-                Seagullfloat += 0.5f;
-            }
-            else
-            {
-                Seagullfloat = Seagullfloat - Time.deltaTime;
-            }
-
-            transform.position = TheClousestSeagull.transform.position;
-            if (MaxSeagullfloat <= Seagullfloat)
-            {
-                StackInSeagull = false;
-                StackIn = false;
-                rb.velocity = Vector2.up * -15;
-                Seagullfloat = 0;
-            }
-            if (MinSeagullfloat >= Seagullfloat)
-            {
-                Seagullfloat = MinSeagullfloat;
-            }
-
-        }
+        //StuckUpdate();
 
 
-
-
-        FindClousestCrab();
-        FindClousestSeagull();
         if (staminaWork == true && staminaMin < stamina && YeldWork == false)
         { 
             stamina = stamina - Time.deltaTime * staminaSpeed * 2;
@@ -308,7 +237,7 @@ public class CharacterMovement : Animation
 
         isGrounded = Physics2D.OverlapCircle(groundCheck.position, checkRadius, whatIsGround);
 
-        if (isGrounded == true && Input.GetKeyDown(KeyCode.Space) && StackInCrab == false && YeldWork == false && GameOverBool == false)
+        if (isGrounded == true && Input.GetKeyDown(KeyCode.Space) && StackIn == false && YeldWork == false && GameOverBool == false)
         {         
             isJumping = true;
             jumpTimeCounter = jumpTime;
@@ -360,6 +289,7 @@ public class CharacterMovement : Animation
             }
         }
     }
+
     //Врезался в машину
     private IEnumerator CrashWithCar()
     {
@@ -390,8 +320,10 @@ public class CharacterMovement : Animation
         rb.velocity = Vector2.up * 49 + Vector2.right * 20;
         yield return new WaitForSeconds(1.5f);
         YeldWork = false;
+        //StackIn(gameObject);
     }
 
+    /*
     //Найти Ближайшего Краба
     GameObject FindClousestCrab()
     {
@@ -424,6 +356,7 @@ public class CharacterMovement : Animation
         }
         return TheClousestSeagull;
     }
+    */
     //Конец
     public void GameOver()
     {
