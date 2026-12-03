@@ -26,6 +26,7 @@ public class CharacterMovement : Animation
     public bool staminaWork = true;
 
     //For Movement
+    public bool stopMovement = false;
     private bool IsGameStopped;
     public float speed;
     private float moveInput;
@@ -47,10 +48,7 @@ public class CharacterMovement : Animation
 
 
     public GameObject Player;
-    //public Animator Tail_Animator;
-   // public Animator Head_Animator;
 
-    bool facingRight;
     //GameObjects
     public GameObject SplashEffect;
     public GameObject SplashBifEffect;
@@ -97,14 +95,7 @@ public class CharacterMovement : Animation
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.tag == "SeagullTargete2")
-        {
-            StartCoroutine(EndSeagull());
-        }
-        if (collision.tag == "Baby")
-        {
-            StartCoroutine(EndBaby());
-        }
+
         if (collision.tag == "Puddle")
         {
             Instantiate(SplashEffect, new Vector3(transform.position.x, transform.position.y, -1f), Quaternion.Euler(-84.15f, 0f, 21.729f));
@@ -124,18 +115,6 @@ public class CharacterMovement : Animation
             PlaySounds(audioClips[Random.Range(0, 5)], volume: 0.5f, p1: 0.8f, p2: 1.1f);
             StartCoroutine(GetALeg());
         }
-        /*
-        if (collision.tag == "Crab")
-        {
-            StackIn = true;
-            StackInCrab = true;
-        }
-        if (collision.tag == "Seagull")
-        {
-            StackIn = true;
-            StackInSeagull = true;
-        }
-        */
         if (collision.tag == "Gum")
         {
             GumForce = 0.45f;
@@ -168,19 +147,22 @@ public class CharacterMovement : Animation
     void FixedUpdate()
     {
         //Seagulls = GameObject.FindGameObjectsWithTag("SeagullTP");
-
-        if (isGrounded == false && YeldWork == false && StackIn == false)
+        if (!stopMovement)
         {
-            moveInput = Input.GetAxis("Horizontal");
-            rb.velocity = new Vector2(moveInput * speed, rb.velocity.y);
-            if (moveInput > 0)
+            if (isGrounded == false && YeldWork == false && StackIn == false)
             {
-                transform.Rotate(Vector3.forward, -rotateSpeed);
+                moveInput = Input.GetAxis("Horizontal");
+                rb.velocity = new Vector2(moveInput * speed, rb.velocity.y);
+                if (moveInput > 0)
+                {
+                    transform.Rotate(Vector3.forward, -rotateSpeed);
+                }
+                else if (moveInput < 0)
+                {
+                    transform.Rotate(Vector3.forward, rotateSpeed);
+                }
             }
-            else if (moveInput < 0)
-            {
-                transform.Rotate(Vector3.forward, rotateSpeed);
-            }
+
         }
     }
 
@@ -235,42 +217,6 @@ public class CharacterMovement : Animation
             ColorNow = ColorWellDone * ((stamina - 100) * -0.01f) + ColorMedium * (1 - (stamina - 100) * -0.01f);
         }
 
-        isGrounded = Physics2D.OverlapCircle(groundCheck.position, checkRadius, whatIsGround);
-
-        if (isGrounded == true && Input.GetKeyDown(KeyCode.Space) && StackIn == false && YeldWork == false && GameOverBool == false)
-        {         
-            isJumping = true;
-            jumpTimeCounter = jumpTime;
-            rb.velocity = Vector2.up * jumpForce * GumForce;
-
-        }
-
-        //if (isGrounded == true)
-        //{
-        //    Head_Animator.SetBool("IsMoving", false);
-        //    Tail_Animator.SetBool("IsMoving", false);
-        //}
-        //else Head_Animator.SetBool("IsMoving", true);
-        //Tail_Animator.SetBool("IsMoving", true);
-
-
-        if (Input.GetKey(KeyCode.Space) && isJumping == true && YeldWork == false && StackIn == false && GameOverBool == false)
-        {
-            //Char_Animator.SetTrigger("Jump");
-            if (jumpTimeCounter > 0)
-            {
-                rb.velocity = Vector2.up * jumpForce;
-                jumpTimeCounter -= Time.deltaTime;
-            }
-            else isJumping = false;
-        }
-
-
-        if (Input.GetKeyUp(KeyCode.Space) && YeldWork == false && StackIn == false)
-        {
-            isJumping = false;
-        }
-
 
 
         if (Input.GetKeyDown("escape") && GameOverBool == false)
@@ -288,8 +234,40 @@ public class CharacterMovement : Animation
                 IsGameStopped = false;
             }
         }
+        Jumping();
     }
 
+    public void Jumping()
+    { 
+        //Seagulls = GameObject.FindGameObjectsWithTag("SeagullTP");
+        if (!stopMovement)
+        {
+            isGrounded = Physics2D.OverlapCircle(groundCheck.position, checkRadius, whatIsGround);
+
+            if (Input.GetKeyUp(KeyCode.Space) && YeldWork == false && StackIn == false)
+            {
+                isJumping = false;
+            }
+
+            if (isGrounded == true && Input.GetKeyDown(KeyCode.Space) && StackIn == false && YeldWork == false && GameOverBool == false)
+            {
+                isJumping = true;
+                jumpTimeCounter = jumpTime;
+                rb.velocity = Vector2.up * jumpForce * GumForce;
+
+            }
+
+            if (Input.GetKey(KeyCode.Space) && isJumping == true && YeldWork == false && StackIn == false && GameOverBool == false)
+            {
+                if (jumpTimeCounter > 0)
+                {
+                    rb.velocity = Vector2.up * jumpForce * 1.2f;
+                    jumpTimeCounter -= Time.deltaTime;
+                }
+                else isJumping = false;
+            }
+        }
+    }
     //Врезался в машину
     private IEnumerator CrashWithCar()
     {
@@ -322,42 +300,6 @@ public class CharacterMovement : Animation
         YeldWork = false;
         //StackIn(gameObject);
     }
-
-    /*
-    //Найти Ближайшего Краба
-    GameObject FindClousestCrab()
-    {
-        float distance = Mathf.Infinity;
-        foreach (GameObject go in Crabs)
-        { 
-            Vector2 diff = go.transform.position - transform.position;
-            float curDistance = diff.sqrMagnitude;
-            if (curDistance < distance)
-            { 
-                TheClousestCrab = go;
-                distance = curDistance;
-            }
-        }
-        return TheClousestCrab;
-    }
-    //Найти Ближайшеую чайку
-    GameObject FindClousestSeagull()
-    {
-        float distance = Mathf.Infinity;
-        foreach (GameObject go in Seagulls)
-        {
-            Vector2 diff = go.transform.position - transform.position;
-            float curDistance = diff.sqrMagnitude;
-            if (curDistance < distance)
-            {
-                TheClousestSeagull = go;
-                distance = curDistance;
-            }
-        }
-        return TheClousestSeagull;
-    }
-    */
-    //Конец
     public void GameOver()
     {
         if (SendedGhsot == false)
@@ -393,18 +335,14 @@ public class CharacterMovement : Animation
         yield return new WaitForSeconds(1.5f);
         SceneManager.LoadScene("DeadBySun");
     }
-    private IEnumerator EndSeagull()
-    {
-        EffectDeath.SetActive(true);
-        yield return new WaitForSeconds(1.5f);
-        SceneManager.LoadScene("DeadBySeagull");
-    }
+    /*
     private IEnumerator EndBaby()
     {
         EffectDeath.SetActive(true);
         yield return new WaitForSeconds(1.5f);
         SceneManager.LoadScene("DeadByBaby");
     }
+    */
     private IEnumerator GoStart()
     {
         EffectGradient.SetActive(true);

@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Seagull : Animation
 {
@@ -15,6 +16,13 @@ public class Seagull : Animation
     private bool YeldWork = false;
     private Rigidbody2D rb;
     private float speed2 = 1f;
+    public GameObject EffectDeath;
+    public GameObject fullObj;
+    public Stack stack;
+    private void Awake()
+    {
+        EffectDeath = GameObject.Find("GradientAppear").transform.GetChild(0).gameObject;
+    }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
@@ -36,11 +44,15 @@ public class Seagull : Animation
         }
         if (collision.tag == "SeagullTargete2")
         {
-
-            if (countH >= 1 && GotAPlayer == false)
+            if (stack.HaveAFish == true)
             {
-                //Destroy(Self);
+                StartCoroutine(EndSeagull());
             }
+            else if (stack.HaveAFish == false)
+            {
+                Destroy(fullObj);
+            }
+
         }
 
         if (collision.tag == "Player")
@@ -139,5 +151,11 @@ public class Seagull : Animation
         yield return new WaitForSeconds(1f);
         TargetMain = Target1;
         PlaySounds(audioClips[0]);
+    }
+    private IEnumerator EndSeagull()
+    {
+        EffectDeath.SetActive(true);
+        yield return new WaitForSeconds(1.5f);
+        SceneManager.LoadScene("DeadBySeagull");
     }
 }

@@ -15123,6 +15123,7 @@ MonoBehaviour:
   staminaMax: 200
   staminaSpeed: 3
   staminaWork: 1
+  stopMovement: 0
   speed: 5
   jumpForce: 10
   jumpTimeCounter: 1

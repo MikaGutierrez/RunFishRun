@@ -42,6 +42,7 @@ public class Stack : MonoBehaviour
                 Fish.GetComponent<CharacterMovement>().currentStack.ExitFish();
             }
             Fish.GetComponent<CharacterMovement>().currentStack = this;
+            Fish.transform.eulerAngles = anle;
         }
 
     }
@@ -70,22 +71,25 @@ public class Stack : MonoBehaviour
 
         if (HaveAFish == true)
         {
-            Fish.transform.eulerAngles = anle;
             Fish.transform.position = StuckInPlace.transform.position;
 
-            if (pressedRight == false && Input.GetKeyDown(KeyCode.A))
+            if (Input.GetKeyDown(KeyCode.A) || pressedRight == true && Input.GetKeyDown(KeyCode.D))
             {
-                Stackfloat += StackAdd;
-                Fish.GetComponent<Rigidbody2D>().AddTorque(20);
-                pressedRight = true;
+                if (pressedRight == false && Input.GetKeyDown(KeyCode.A))
+                {
+                    Stackfloat += StackAdd;
+                    //Fish.transform.Rotate(Vector3.forward, 50);
+                    //RotateFish(-50);
+                    pressedRight = true;
+                }
+                if (pressedRight == true && Input.GetKeyDown(KeyCode.D))
+                {
+                    Stackfloat += StackAdd;
+                    //Fish.transform.Rotate(Vector3.forward, -50);
+                    //RotateFish(50);
+                    pressedRight = false;
+                }
             }
-            if (pressedRight == true && Input.GetKeyDown(KeyCode.D))
-            {
-                Stackfloat += StackAdd;
-                Fish.GetComponent<Rigidbody2D>().AddTorque(-20);
-                pressedRight = false;
-            }
-
             else
             {
                 Stackfloat = Stackfloat - Time.deltaTime;
@@ -106,5 +110,12 @@ public class Stack : MonoBehaviour
             }
 
         }
+    }
+
+    private IEnumerator RotateFish(float force)
+    {
+        transform.Rotate(Vector3.forward, force);
+        yield return new WaitForSeconds(1.5f);
+        transform.Rotate(Vector3.forward, 0f);
     }
 }

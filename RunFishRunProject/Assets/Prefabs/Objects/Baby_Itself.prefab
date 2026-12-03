@@ -589,7 +589,7 @@ BoxCollider2D:
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: -0.06342316, y: 1.4627419}
+  m_Offset: {x: -0.06342316, y: 1.1192274}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -600,7 +600,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 1.3805695, y: 2.6728363}
+  m_Size: {x: 1.3805695, y: 3.3598652}
   m_EdgeRadius: 0
 --- !u!114 &9153168707503569930
 MonoBehaviour:
@@ -627,6 +627,7 @@ MonoBehaviour:
   Splash: {fileID: 5028706595577230985, guid: 0aaf0760c446c3c41a433812c13e4cc9, type: 3}
   speed: 4
   Acceleration: 0.15
+  EffectDeath: {fileID: 0}
 --- !u!82 &3528453162726407169
 AudioSource:
   m_ObjectHideFlags: 0

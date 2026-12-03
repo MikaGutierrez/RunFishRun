@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class BabyRun : Animation
 {
@@ -8,7 +9,11 @@ public class BabyRun : Animation
     public GameObject Splash;
     public float speed;
     public float Acceleration;
-    // Start is called before the first frame update
+    public GameObject EffectDeath;
+    private void Awake()
+    {
+        EffectDeath = GameObject.Find("GradientAppear").transform.GetChild(0).gameObject;
+    }
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.tag == "StopTheBaby")
@@ -17,6 +22,9 @@ public class BabyRun : Animation
         }
         if (collision.tag == "Player")
         {
+            collision.gameObject.GetComponent<CharacterMovement>().stopMovement = true;
+            collision.gameObject.GetComponent<Rigidbody2D>().velocity = Vector2.up * 10 + Vector2.right * 1.5f;
+            //collision.gameObject.GetComponent<Rigidbody2D>().AddTorque(60);
             StartCoroutine(StopBaby2());
         }
     }
@@ -51,6 +59,13 @@ public class BabyRun : Animation
         Acceleration = 0;
         yield return new WaitForSeconds(1f);
         ChangeAnimationState(animationNames[2]);
+        StartCoroutine(EndBaby());
+    }
 
+    private IEnumerator EndBaby()
+    {
+        EffectDeath.SetActive(true);
+        yield return new WaitForSeconds(1.5f);
+        SceneManager.LoadScene("DeadByBaby");
     }
 }
