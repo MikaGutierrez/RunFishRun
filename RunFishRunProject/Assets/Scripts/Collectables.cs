@@ -1,13 +1,52 @@
+using GameSave;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
+using static DataToSave;
 
 public class Collectables : MonoBehaviour
 {
-    private GameObject Player;
     public GameObject Self;
     public GameObject SoundCollectable;
+    public string addName;
+    public string fullName;
     private bool IsDestroyed;
+    public bool collected;
+    private Saver saver;
+
+
+    private void Awake()
+    {
+        saver = new Saver(Application.persistentDataPath, "player.json");
+    }
+    void Start()
+    {
+        fullName = SceneManager.GetActiveScene().name + "_" + addName;
+
+        SaveData data = saver.Load<SaveData>();
+        if (data != null)
+        {
+            if (data.collected != null)
+            {
+                foreach (string collectable in data.collected)
+                {
+                    if (collectable == fullName)
+                    {
+                        collected = true;
+                    }
+                }
+            }
+        }
+        else
+        { Debug.Log("нет"); }
+
+        if (collected == false)
+        {
+            Debug.Log("грустно собери меня");
+        }
+    }
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.tag == "Player")
@@ -17,13 +56,36 @@ public class Collectables : MonoBehaviour
         }
     }
     // Start is called before the first frame update
-    void Start()
-    {
-        Player = GameObject.FindGameObjectWithTag("Player");
-    }
+
 
     private IEnumerator Destroy()
     {
+        if (collected == false)
+        {
+            Debug.Log("0");
+            SaveData data = saver.Load<SaveData>();
+            
+            if (data == null)
+            {
+                data = new SaveData();
+            }
+
+
+            if (data != null)
+            {
+                Debug.Log("1");
+                if (data.collected == null)
+                {
+                    Debug.Log("2");
+                    data.collected = new List<string>();
+                }
+                data.collected.Add(fullName);
+            }
+            saver.Save(data);
+        }
+
+
+
         if (IsDestroyed == false)
         {
             IsDestroyed = true;

@@ -1,7 +1,10 @@
+using GameSave;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using static DataToSave;
+using static UnityEditor.Progress;
 
 public class CharacterMovement : Animation
 {
@@ -81,6 +84,9 @@ public class CharacterMovement : Animation
     private bool FirstTimeOnGround;
     private bool FirstTimeOnPuddle;
 
+
+    private Saver saver;
+
     private void OnTriggerStay2D(Collider2D collision)
     {
         if (collision.tag == "Puddle")
@@ -129,9 +135,20 @@ public class CharacterMovement : Animation
         }
         
     }
+    private void Awake()
+    {
+        saver = new Saver(Application.persistentDataPath, "player.json");
+    }
     void Start()
     {
-        CollectblesCount = 0;
+        SaveData data = saver.Load<SaveData>();
+        if (data != null)
+        { 
+            Debug.Log("есть");
+            transform.position = new Vector3(data.xPosition, data.yPosition, 0);
+        }
+        else
+        { Debug.Log("нет"); }
         Debug.Log(TapUI);
         Debug.Log(TapUI.transform.GetChild(0).gameObject);
         TapUI.transform.GetChild(0).gameObject.SetActive(false);

@@ -9,5 +9,6 @@ public class DataToSave : MonoBehaviour
     {
         public float xPosition;
         public float yPosition;
+        public List<string> collected;
     }
 }
