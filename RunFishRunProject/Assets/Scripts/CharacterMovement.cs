@@ -149,8 +149,6 @@ public class CharacterMovement : Animation
         }
         else
         { Debug.Log("нет"); }
-        Debug.Log(TapUI);
-        Debug.Log(TapUI.transform.GetChild(0).gameObject);
         TapUI.transform.GetChild(0).gameObject.SetActive(false);
         //Crabs = GameObject.FindGameObjectsWithTag("CrabTP");
         StopPanel.SetActive(false);
