@@ -8,10 +8,10 @@ using static UnityEditor.Progress;
 
 public class CharacterMovement : Animation
 {
-    //Коллекционные предметы
+    [Header("CollectblesCount")]
     public static int CollectblesCount = 0;
 
-    //Color for Fish
+    [Header("Fish Color")]
     public SpriteRenderer HeadRenderer;
     public SpriteRenderer BodyRenderer;
     public SpriteRenderer TailRenderer;
@@ -21,29 +21,29 @@ public class CharacterMovement : Animation
     public static Color ColorNow;
     public Color ColorInvisible;
 
-    //Stamina
+    [Header("Stamina")]
     public float stamina = 200;
     public float staminaMin = 0;
     public float staminaMax = 200;
     public float staminaSpeed;
     public bool staminaWork = true;
 
-    //For Movement
+    [Header("Movement")]
     public bool stopMovement = false;
     private bool IsGameStopped;
     public float speed;
     private float moveInput;
 
-    //For Jump
+    [Header("Jump")]
     public float jumpForce;
     public float jumpTimeCounter;
     public float jumpTime;
     public bool isJumping;
 
-    //For Rotation
+    [Header("Rotation")]
     public float rotateSpeed;
 
-    //Ground Check
+    [Header("GroundCheck")]
     private bool isGrounded;
     public Transform groundCheck;
     public float checkRadius;
@@ -52,7 +52,7 @@ public class CharacterMovement : Animation
 
     public GameObject Player;
 
-    //GameObjects
+    [Header("GameObjects")]
     public GameObject SplashEffect;
     public GameObject SplashBifEffect;
     public GameObject FishWallEffect;
@@ -65,22 +65,22 @@ public class CharacterMovement : Animation
     public GameObject EffectGradient;
     private float GumForce = 1;
 
-    //Rigidbody2D
+    [Header("RidgidBody2D")]
     private Rigidbody2D rb;
+    [Header("Joint")]
+    public SpringJoint2D springJoint;
 
-    //Coroutine
+    [Header("Coroutine")]
     private bool YeldWork = false;
     private bool GameOverBool = false;
     private bool SendedGhsot = false;
 
-    //Застрял
-
-    //public GameObject StuckInPlace;
+    [Header("Stack")]
     public bool StackIn = false;
     public Stack currentStack;
 
 
-    //Для звуков
+    [Header("Sonds")]
     private bool FirstTimeOnGround;
     private bool FirstTimeOnPuddle;
 
@@ -264,7 +264,7 @@ public class CharacterMovement : Animation
                 isJumping = false;
             }
 
-            if (isGrounded == true && Input.GetKeyDown(KeyCode.Space) && StackIn == false && YeldWork == false && GameOverBool == false)
+            if ((isGrounded == true || springJoint.enabled == true ) && Input.GetKeyDown(KeyCode.Space) && StackIn == false && YeldWork == false && GameOverBool == false)
             {
                 isJumping = true;
                 jumpTimeCounter = jumpTime;
@@ -274,6 +274,7 @@ public class CharacterMovement : Animation
 
             if (Input.GetKey(KeyCode.Space) && isJumping == true && YeldWork == false && StackIn == false && GameOverBool == false)
             {
+                springJoint.enabled = false;
                 if (jumpTimeCounter > 0)
                 {
                     rb.velocity = Vector2.up * jumpForce * 1.2f;

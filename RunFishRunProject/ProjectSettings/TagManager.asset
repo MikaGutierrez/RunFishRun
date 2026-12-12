@@ -23,6 +23,8 @@ TagManager:
   - StopTheBaby
   - Collectable
   - StartFishParicle
+  - BatutThing
+  - Interact
   layers:
   - Default
   - TransparentFX
