@@ -15312,6 +15312,7 @@ MonoBehaviour:
   TapUI: {fileID: 2142590511}
   EffectDeath: {fileID: 1438596551}
   EffectGradient: {fileID: 1888527721}
+  springJoint: {fileID: 0}
   StackIn: 0
   currentStack: {fileID: 0}
 --- !u!212 &1788829851588050181
