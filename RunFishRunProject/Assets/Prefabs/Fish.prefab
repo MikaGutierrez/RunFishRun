@@ -289,7 +289,7 @@ MonoBehaviour:
   isJumping: 0
   rotateSpeed: 5
   groundCheck: {fileID: 3273092051734022635}
-  checkRadius: 0.18
+  checkRadius: 0.22
   whatIsGround:
     serializedVersion: 2
     m_Bits: 64
@@ -449,7 +449,7 @@ Transform:
   m_GameObject: {fileID: 7812323638098780398}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.05, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
