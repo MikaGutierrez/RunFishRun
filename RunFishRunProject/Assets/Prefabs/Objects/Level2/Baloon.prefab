@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &6355809539040434277
+--- !u!1 &6297205408051909669
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,39 +8,39 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 6261583903376902225}
-  - component: {fileID: 9125352075496776860}
-  - component: {fileID: 3796374750080544636}
+  - component: {fileID: 2751958001800970227}
+  - component: {fileID: 2947145576865537804}
+  - component: {fileID: 4298490487649268402}
   m_Layer: 6
   m_Name: Baloon
-  m_TagString: Untagged
+  m_TagString: Baloon
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &6261583903376902225
+--- !u!4 &2751958001800970227
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6355809539040434277}
+  m_GameObject: {fileID: 6297205408051909669}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -34.55, y: 4.81, z: 0}
-  m_LocalScale: {x: 0.17799, y: 0.17799, z: 0.17799}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 2482243308609655774}
-  m_Father: {fileID: 0}
+  - {fileID: 219844086571419321}
+  m_Father: {fileID: 6261583903376902225}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!212 &9125352075496776860
+--- !u!212 &2947145576865537804
 SpriteRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6355809539040434277}
+  m_GameObject: {fileID: 6297205408051909669}
   m_Enabled: 1
   m_CastShadows: 0
   m_ReceiveShadows: 0
@@ -86,13 +86,13 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!70 &3796374750080544636
+--- !u!70 &4298490487649268402
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6355809539040434277}
+  m_GameObject: {fileID: 6297205408051909669}
   m_Enabled: 1
   m_Density: 1
   m_Material: {fileID: 0}
@@ -121,7 +121,7 @@ CapsuleCollider2D:
   m_Offset: {x: -0.21507098, y: 0.8125028}
   m_Size: {x: 6.942195, y: 8.614993}
   m_Direction: 0
---- !u!1 &8973895669993953945
+--- !u!1 &6355809539040434277
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -129,40 +129,94 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 2482243308609655774}
-  - component: {fileID: 1011066469475723218}
-  - component: {fileID: 7653019806533650508}
-  - component: {fileID: 4399301593523229497}
-  - component: {fileID: 7556354297024692365}
-  m_Layer: 0
+  - component: {fileID: 6261583903376902225}
+  - component: {fileID: 4824095514374095576}
+  m_Layer: 6
+  m_Name: Baloon
+  m_TagString: Baloon
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6261583903376902225
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6355809539040434277}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -34.55, y: 4.81, z: 0}
+  m_LocalScale: {x: 0.17799, y: 0.17799, z: 0.17799}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2751958001800970227}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &4824095514374095576
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6355809539040434277}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 30b960c2884f6514ca25f0c8350c355c, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &6966211799089217759
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 219844086571419321}
+  - component: {fileID: 2990802458220184810}
+  - component: {fileID: 624406998498468857}
+  - component: {fileID: 9101845225309141046}
+  - component: {fileID: 7306084922605998585}
+  m_Layer: 3
   m_Name: BaloonString
   m_TagString: Interact
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &2482243308609655774
+--- !u!4 &219844086571419321
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8973895669993953945}
+  m_GameObject: {fileID: 6966211799089217759}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: -7.3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 6261583903376902225}
+  m_Father: {fileID: 2751958001800970227}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!212 &1011066469475723218
+--- !u!212 &2990802458220184810
 SpriteRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8973895669993953945}
+  m_GameObject: {fileID: 6966211799089217759}
   m_Enabled: 1
   m_CastShadows: 0
   m_ReceiveShadows: 0
@@ -208,13 +262,13 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!61 &7653019806533650508
+--- !u!61 &624406998498468857
 BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8973895669993953945}
+  m_GameObject: {fileID: 6966211799089217759}
   m_Enabled: 1
   m_Density: 1
   m_Material: {fileID: 0}
@@ -253,26 +307,27 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 0.5686361, y: 9.905439}
   m_EdgeRadius: 0
---- !u!114 &4399301593523229497
+--- !u!114 &9101845225309141046
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8973895669993953945}
+  m_GameObject: {fileID: 6966211799089217759}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bb6b561a86f71b649b284873cf412a5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!50 &7556354297024692365
+  fullBaloon: {fileID: 6355809539040434277}
+--- !u!50 &7306084922605998585
 Rigidbody2D:
   serializedVersion: 4
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8973895669993953945}
+  m_GameObject: {fileID: 6966211799089217759}
   m_BodyType: 2
   m_Simulated: 1
   m_UseFullKinematicContacts: 0

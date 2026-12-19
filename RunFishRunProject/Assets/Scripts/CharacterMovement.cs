@@ -39,6 +39,8 @@ public class CharacterMovement : Animation
     public float jumpTimeCounter;
     public float jumpTime;
     public bool isJumping;
+    public bool inPlasticBalls;
+    public float jumpForceInPlasticBalls;
 
     [Header("Rotation")]
     public float rotateSpeed;
@@ -69,6 +71,7 @@ public class CharacterMovement : Animation
     private Rigidbody2D rb;
     [Header("Joint")]
     public SpringJoint2D springJoint;
+    public bool canJoint;
 
     [Header("Coroutine")]
     private bool YeldWork = false;
@@ -101,7 +104,11 @@ public class CharacterMovement : Animation
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
-
+        if (collision.tag == "BaloonDoorFish")
+        {
+            springJoint.enabled = false;
+            StartCoroutine(CantCatch());
+        }
         if (collision.tag == "Puddle")
         {
             Instantiate(SplashEffect, new Vector3(transform.position.x, transform.position.y, -1f), Quaternion.Euler(-84.15f, 0f, 21.729f));
@@ -125,6 +132,10 @@ public class CharacterMovement : Animation
         {
             GumForce = 0.45f;
         }
+        if (collision.tag == "PlasticBall")
+        {
+            inPlasticBalls = true;
+        }
     }
 
     private void OnTriggerExit2D(Collider2D collision)
@@ -133,7 +144,11 @@ public class CharacterMovement : Animation
         {
             GumForce = 1f;
         }
-        
+        if (collision.tag == "PlasticBall")
+        {
+            inPlasticBalls = false;
+        }
+
     }
     private void Awake()
     {
@@ -156,6 +171,7 @@ public class CharacterMovement : Animation
         Time.timeScale = 1f;
         IsGameStopped = false;
         rb = GetComponent<Rigidbody2D>();
+        canJoint = true;
         //Char_Animator = gameObject.GetComponent<Animator>();
     }
 
@@ -268,12 +284,23 @@ public class CharacterMovement : Animation
             {
                 isJumping = true;
                 jumpTimeCounter = jumpTime;
-                rb.velocity = Vector2.up * jumpForce * GumForce;
+                if (inPlasticBalls == true)
+                {
+                    rb.velocity = Vector2.up * jumpForceInPlasticBalls;
+                }
+                else
+                {
+                    rb.velocity = Vector2.up * jumpForce;
+                }
 
             }
 
             if (Input.GetKey(KeyCode.Space) && isJumping == true && YeldWork == false && StackIn == false && GameOverBool == false)
             {
+                if (springJoint.enabled == true)
+                {
+                    StartCoroutine(CantCatch());
+                }
                 springJoint.enabled = false;
                 if (jumpTimeCounter > 0)
                 {
@@ -364,5 +391,11 @@ public class CharacterMovement : Animation
         EffectGradient.SetActive(true);
         yield return new WaitForSeconds(1.5f);
         SceneManager.LoadScene("MainMenu");
+    }
+    private IEnumerator CantCatch()
+    {
+        canJoint = false;
+        yield return new WaitForSeconds(0.01f);
+        canJoint = true;
     }
 }

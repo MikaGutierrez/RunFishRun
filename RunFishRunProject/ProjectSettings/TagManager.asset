@@ -25,18 +25,23 @@ TagManager:
   - StartFishParicle
   - BatutThing
   - Interact
+  - PlasticBall
+  - Baloon
+  - BaloonDoor
+  - BaloonDoorFish
+  - BaloonDestroy
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - String
   - Water
   - UI
   - Ground
   - Player
   - CrabChillZone
   - Crab
-  - 
+  - BaloonDoor
   - 
   - 
   - 
