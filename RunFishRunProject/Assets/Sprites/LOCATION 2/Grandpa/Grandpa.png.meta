@@ -387,9 +387,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 91
-        y: 84
+        y: 87
         width: 9
-        height: 12
+        height: 9
       alignment: 9
       pivot: {x: 0.5493571, y: 0.9302597}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -911,10 +911,10 @@ TextureImporter:
       name: Grandpa_38
       rect:
         serializedVersion: 2
-        x: 82
-        y: 85
-        width: 6
-        height: 10
+        x: 76
+        y: 84
+        width: 11
+        height: 12
       alignment: 9
       pivot: {x: 0.7040138, y: 0.7615074}
       border: {x: 0, y: 0, z: 0, w: 0}
