@@ -1,0 +1,985 @@
+fileFormatVersion: 2
+guid: 6da25b9f49b8a5a4d84e3113bbec0a62
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 25
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Grandpa_0
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 168
+        width: 54
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5192942, y: 0.447905}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 478fad2c8e42e994da6f8a3aa052dfec
+      internalID: -1661298697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_1
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 184
+        width: 24
+        height: 36
+      alignment: 9
+      pivot: {x: 0.72791225, y: 0.4276462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 803a68b9c622d66419900a9c08d01091
+      internalID: 181095521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_2
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 187
+        width: 12
+        height: 11
+      alignment: 9
+      pivot: {x: 0.782177, y: 0.28688604}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b2f605d1e2cd054184ccc3904c2dc11
+      internalID: 1053701716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_3
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 182
+        width: 1
+        height: 5
+      alignment: 9
+      pivot: {x: 0.54293823, y: 0.955072}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78e009ec96227094a8ab94d3eec413fe
+      internalID: -1316435730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_4
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 9
+        width: 55
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e851d7181ccd4994194ca68460861cfe
+      internalID: -880824620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_5
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 127
+        width: 9
+        height: 27
+      alignment: 9
+      pivot: {x: 0.484169, y: 0.9960655}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5c1645e8f29cfa42b3c44e7ace66b1d
+      internalID: 1516142259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_6
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 127
+        width: 9
+        height: 27
+      alignment: 9
+      pivot: {x: 0.48416817, y: 0.9749564}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b010274a1ca635448959552e53d10f5
+      internalID: 2030071959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_7
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 148
+        width: 17
+        height: 31
+      alignment: 9
+      pivot: {x: 0.4846775, y: 0.012665779}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0bf9b78b66b989459622b1c3b2d79ab
+      internalID: -549873206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_8
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 132
+        width: 21
+        height: 13
+      alignment: 9
+      pivot: {x: 0.49999928, y: 0.01912748}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3357163ae495fb1489bc5ecb00aca032
+      internalID: -383455879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_9
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 100
+        width: 8
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5178118, y: 0.9894111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f5d85670a76346468161f7986a853e8
+      internalID: 810409340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_10
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 100
+        width: 8
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5356216, y: 0.9584361}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bed93525b280cd149b39bd2626976647
+      internalID: 748868491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_11
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 91
+        width: 21
+        height: 37
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e5da839dc69c854293fa93f7f691cae
+      internalID: -1593458624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_12
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 91
+        width: 21
+        height: 37
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d27ca4c360976f3469e83935c46c9631
+      internalID: 126847325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_13
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 84
+        width: 9
+        height: 12
+      alignment: 9
+      pivot: {x: 0.5493571, y: 0.9302597}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9073a7807c29814dbc11744e75af855
+      internalID: -517869853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_14
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 81
+        width: 12
+        height: 15
+      alignment: 9
+      pivot: {x: 0.648859, y: 0.9444509}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbdfd28c00fefd74cbed049369508e2e
+      internalID: -851735111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_15
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 84
+        width: 11
+        height: 12
+      alignment: 9
+      pivot: {x: 0.5851982, y: 0.93479604}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8700b9a361d9ea409e8ffa058e5c519
+      internalID: 2089349679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_16
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 81
+        width: 12
+        height: 15
+      alignment: 9
+      pivot: {x: 0.6662356, y: 0.9844553}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4993f7a08c431e45a3683b65d0d650b
+      internalID: 1134551072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_17
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 54
+        width: 7
+        height: 32
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfbd5ceb6200daa438733bb12899dbef
+      internalID: 1978989551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_18
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 54
+        width: 7
+        height: 32
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be2a8bd5be12b5841b950ea50f3c3a6d
+      internalID: 1863822897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_19
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 63
+        width: 11
+        height: 12
+      alignment: 9
+      pivot: {x: 0.72191966, y: 0.925862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ebe41508b4c7c540bf58d562d9bd6a5
+      internalID: -2084728366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_20
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 44
+        width: 7
+        height: 11
+      alignment: 9
+      pivot: {x: 0.9969657, y: 0.7610314}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f2a3a66d8e99054c981f75147327008
+      internalID: -1665453219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_21
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 43
+        width: 10
+        height: 12
+      alignment: 9
+      pivot: {x: 0.67669904, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5517e62a3eafc0f4f97f0fb030ec7385
+      internalID: -1507948910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_22
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 45
+        width: 6
+        height: 10
+      alignment: 9
+      pivot: {x: 0.97855884, y: 0.809222}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24f0d858dc478124daf8242fe415a786
+      internalID: 1729387136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_23
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 43
+        width: 11
+        height: 13
+      alignment: 9
+      pivot: {x: 0.5552188, y: 1.0139544}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac674acf4ff939249b9b1e1ffa0e7b87
+      internalID: 1282953460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_24
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 19
+        width: 9
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47601998, y: 0.9291837}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e23484a36d987d74398cb4910ef91dc4
+      internalID: 1099861399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_25
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 19
+        width: 9
+        height: 31
+      alignment: 9
+      pivot: {x: 0.5119883, y: 0.9373421}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ec66b5c021a9924090bbea391f9b7c6
+      internalID: -1382873702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_26
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 5
+        width: 23
+        height: 10
+      alignment: 9
+      pivot: {x: 0.7627378, y: 0.97088116}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11759691029dfc943970c3e91742f6f5
+      internalID: -1804308301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_27
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 5
+        width: 23
+        height: 10
+      alignment: 9
+      pivot: {x: 0.7593258, y: 0.9708812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfb16369592d36749b01e4c630e64670
+      internalID: 639126159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_28
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 180
+        width: 3
+        height: 7
+      alignment: 9
+      pivot: {x: 0.4856924, y: 1.0151759}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d46921b77824107478b3f0570bef0494
+      internalID: 863593837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_29
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 181
+        width: 4
+        height: 6
+      alignment: 9
+      pivot: {x: 0.48926544, y: 0.9793981}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b86a1e0354210134ea56dd39406933a0
+      internalID: 1869065464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_30
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 32
+        width: 3
+        height: 7
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82c1503fe36780548ba979295d22a115
+      internalID: 718473371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_31
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 32
+        width: 3
+        height: 7
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 689bc637a8b3bde48bbd53a6f0085e3f
+      internalID: 550160211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_32
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 32
+        width: 3
+        height: 7
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55d3b3da6e1cb814eab5f61e07632632
+      internalID: -1430125999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_33
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 35
+        width: 2
+        height: 4
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 917232c03c0f23945b0cc490f00b42c9
+      internalID: -1359412432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_34
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 32
+        width: 3
+        height: 7
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e0490bc7f3a62146b8fe77ffc361df5
+      internalID: -1113199272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_35
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 32
+        width: 3
+        height: 7
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcfb3bff312dd4e4eaa6f51a311ba4d7
+      internalID: -1793782155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_36
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 33
+        width: 3
+        height: 6
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26c292df4d8071b48b2d8080261cebec
+      internalID: -803089292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_37
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 35
+        width: 2
+        height: 4
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f8e84b5cbdb4834bbfba72bf370805d
+      internalID: 1803271870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grandpa_38
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 85
+        width: 6
+        height: 10
+      alignment: 9
+      pivot: {x: 0.7040138, y: 0.7615074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9777134d66a5a148981dd1e2ad13185
+      internalID: 2025478697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Grandpa_0: -1661298697
+      Grandpa_1: 181095521
+      Grandpa_10: 748868491
+      Grandpa_11: -1593458624
+      Grandpa_12: 126847325
+      Grandpa_13: -517869853
+      Grandpa_14: -851735111
+      Grandpa_15: 2089349679
+      Grandpa_16: 1134551072
+      Grandpa_17: 1978989551
+      Grandpa_18: 1863822897
+      Grandpa_19: -2084728366
+      Grandpa_2: 1053701716
+      Grandpa_20: -1665453219
+      Grandpa_21: -1507948910
+      Grandpa_22: 1729387136
+      Grandpa_23: 1282953460
+      Grandpa_24: 1099861399
+      Grandpa_25: -1382873702
+      Grandpa_26: -1804308301
+      Grandpa_27: 639126159
+      Grandpa_28: 863593837
+      Grandpa_29: 1869065464
+      Grandpa_3: -1316435730
+      Grandpa_30: 718473371
+      Grandpa_31: 550160211
+      Grandpa_32: -1430125999
+      Grandpa_33: -1359412432
+      Grandpa_34: -1113199272
+      Grandpa_35: -1793782155
+      Grandpa_36: -803089292
+      Grandpa_37: 1803271870
+      Grandpa_38: 2025478697
+      Grandpa_4: -880824620
+      Grandpa_5: 1516142259
+      Grandpa_6: 2030071959
+      Grandpa_7: -549873206
+      Grandpa_8: -383455879
+      Grandpa_9: 810409340
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
