@@ -15,7 +15,7 @@ C:/Users/holya/Documents/GitHub/RunFishRun/RunFishRunProject
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-50222
+54065
 Successfully changed project path to: C:/Users/holya/Documents/GitHub/RunFishRun/RunFishRunProject
 C:/Users/holya/Documents/GitHub/RunFishRun/RunFishRunProject
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -49,12 +49,12 @@ C:/Users/holya/Documents/GitHub/RunFishRun/RunFishRunProject
     "memorysetup-temp-allocator-size-cloud-worker=32768"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [5076] Host "[IP] 192.168.31.244 [Port] 0 [Flags] 2 [Guid] 2780468411 [EditorId] 2780468411 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-13TATN6K) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+Player connection [19612] Host "[IP] 172.19.0.1 [Port] 0 [Flags] 2 [Guid] 3293553581 [EditorId] 3293553581 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-13TATN6K) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
 
-Player connection [5076] Host "[IP] 192.168.31.244 [Port] 0 [Flags] 2 [Guid] 2780468411 [EditorId] 2780468411 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-13TATN6K) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [19612] Host "[IP] 172.19.0.1 [Port] 0 [Flags] 2 [Guid] 3293553581 [EditorId] 3293553581 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-13TATN6K) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
 
 [Physics::Module] Initialized MultithreadedJobDispatcher with 15 workers.
-Refreshing native plugins compatible for Editor in 27.94 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 26.55 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2022.3.30f1 (70558241b701)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.30f1/Editor/Data/Resources/UnitySubsystems
@@ -70,46 +70,46 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.30f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.30f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.30f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56436
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56960
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.30f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.30f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.018839 seconds.
-- Loaded All Assemblies, in  0.526 seconds
+Registered in 0.022796 seconds.
+- Loaded All Assemblies, in  0.476 seconds
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.368 seconds
-Domain Reload Profiling: 890ms
-	BeginReloadAssembly (157ms)
+- Finished resetting the current domain, in  0.370 seconds
+Domain Reload Profiling: 841ms
+	BeginReloadAssembly (136ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (52ms)
-	RebuildNativeTypeToScriptingClass (15ms)
-	initialDomainReloadingComplete (95ms)
-	LoadAllAssembliesAndSetupDomain (203ms)
-		LoadAssemblies (152ms)
+	RebuildCommonClasses (43ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (96ms)
+	LoadAllAssembliesAndSetupDomain (183ms)
+		LoadAssemblies (132ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (200ms)
-			TypeCache.Refresh (198ms)
-				TypeCache.ScanAssembly (180ms)
-			ScanForSourceGeneratedMonoScriptInfo (1ms)
-			ResolveRequiredComponents (1ms)
-	FinalizeReload (369ms)
+		AnalyzeDomain (180ms)
+			TypeCache.Refresh (178ms)
+				TypeCache.ScanAssembly (162ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (370ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (287ms)
+		SetupLoadedEditorAssemblies (296ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (16ms)
+			InitializePlatformSupportModulesInManaged (17ms)
 			SetLoadedEditorAssemblies (7ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (3ms)
-			ProcessInitializeOnLoadAttributes (200ms)
-			ProcessInitializeOnLoadMethodAttributes (62ms)
+			BeforeProcessingInitializeOnLoad (4ms)
+			ProcessInitializeOnLoadAttributes (201ms)
+			ProcessInitializeOnLoadMethodAttributes (68ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -117,8 +117,8 @@ Domain Reload Profiling: 890ms
 ========================================================================
 Worker process is ready to serve import requests
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  1.436 seconds
-Refreshing native plugins compatible for Editor in 13.96 ms, found 4 plugins.
+- Loaded All Assemblies, in  1.084 seconds
+Refreshing native plugins compatible for Editor in 16.65 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Package Manager log level set to [2]
@@ -126,47 +126,47 @@ Package Manager log level set to [2]
 [Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.205 seconds
-Domain Reload Profiling: 2632ms
-	BeginReloadAssembly (262ms)
+- Finished resetting the current domain, in  1.268 seconds
+Domain Reload Profiling: 2343ms
+	BeginReloadAssembly (188ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (10ms)
+		DisableScriptedObjects (7ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (31ms)
-	RebuildCommonClasses (62ms)
-	RebuildNativeTypeToScriptingClass (21ms)
-	initialDomainReloadingComplete (80ms)
-	LoadAllAssembliesAndSetupDomain (1002ms)
-		LoadAssemblies (743ms)
+		CreateAndSetChildDomain (22ms)
+	RebuildCommonClasses (44ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (72ms)
+	LoadAllAssembliesAndSetupDomain (757ms)
+		LoadAssemblies (531ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (416ms)
-			TypeCache.Refresh (359ms)
-				TypeCache.ScanAssembly (322ms)
-			ScanForSourceGeneratedMonoScriptInfo (41ms)
+		AnalyzeDomain (340ms)
+			TypeCache.Refresh (290ms)
+				TypeCache.ScanAssembly (260ms)
+			ScanForSourceGeneratedMonoScriptInfo (36ms)
 			ResolveRequiredComponents (13ms)
-	FinalizeReload (1206ms)
+	FinalizeReload (1269ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (919ms)
+		SetupLoadedEditorAssemblies (996ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (15ms)
-			SetLoadedEditorAssemblies (8ms)
+			InitializePlatformSupportModulesInManaged (18ms)
+			SetLoadedEditorAssemblies (6ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (141ms)
-			ProcessInitializeOnLoadAttributes (680ms)
-			ProcessInitializeOnLoadMethodAttributes (55ms)
-			AfterProcessingInitializeOnLoad (19ms)
+			BeforeProcessingInitializeOnLoad (152ms)
+			ProcessInitializeOnLoadAttributes (734ms)
+			ProcessInitializeOnLoadMethodAttributes (60ms)
+			AfterProcessingInitializeOnLoad (25ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
-Refreshing native plugins compatible for Editor in 16.53 ms, found 4 plugins.
+		AwakeInstancesAfterBackupRestoration (12ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.07 seconds
+Refreshing native plugins compatible for Editor in 12.39 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 4248 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 83 unused Assets / (148.3 KB). Loaded Objects now: 4708.
-Memory consumption went from 146.9 MB to 146.7 MB.
-Total: 5.053200 ms (FindLiveObjects: 0.351100 ms CreateObjectMapping: 0.377200 ms MarkObjects: 4.058200 ms  DeleteObjects: 0.265000 ms)
+Unloading 83 unused Assets / (148.2 KB). Loaded Objects now: 4709.
+Memory consumption went from 147.0 MB to 146.8 MB.
+Total: 4.898200 ms (FindLiveObjects: 0.376300 ms CreateObjectMapping: 0.407300 ms MarkObjects: 3.827100 ms  DeleteObjects: 0.286200 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
@@ -184,537 +184,25 @@ AssetImportParameters requested are different than current active one (requested
   custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
 Received Import Request.
-  Time since last request: 1954.679881 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Spears.png
-  artifactKey: Guid(2e5677762896b2e44a99fc7394fe3fb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Spears.png using Guid(2e5677762896b2e44a99fc7394fe3fb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f632b52814a5a25ca71c27d3018d451a') in 0.121796 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 198.246680 seconds.
+  Time since last request: 8175.916309 seconds.
   path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
   artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f72adbcac55d7280d6a0bd99b4e3be66') in 0.022508 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 10.379547 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Spears.png
-  artifactKey: Guid(2e5677762896b2e44a99fc7394fe3fb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Spears.png using Guid(2e5677762896b2e44a99fc7394fe3fb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f156cc80bac50968b37f3d2af4191753') in 0.015880 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.008767 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '394c19707de52c35e8155360b1484821') in 0.016932 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 3.240546 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Spears.png
-  artifactKey: Guid(2e5677762896b2e44a99fc7394fe3fb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Spears.png using Guid(2e5677762896b2e44a99fc7394fe3fb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '33a98dba9933b715016c873aeae34005') in 0.009645 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.014599 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a5abd1306f5646c16f3db95352fe7236') in 0.016742 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 25.432784 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Spears.png
-  artifactKey: Guid(2e5677762896b2e44a99fc7394fe3fb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Spears.png using Guid(2e5677762896b2e44a99fc7394fe3fb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c4c19394c94c23870d7c8beb20a354af') in 0.012016 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time since last request: 0.012867 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '92191c2f64bbe52dc48a211fc14b65df') in 0.015589 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time since last request: 8.171315 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Spears.png
-  artifactKey: Guid(2e5677762896b2e44a99fc7394fe3fb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Spears.png using Guid(2e5677762896b2e44a99fc7394fe3fb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '367bd2bc495dc68e2fd29e4567e83ea8') in 0.007126 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time since last request: 0.016845 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ffb69ed59b53567f0d5ec21bd5ca1a06') in 0.012649 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time since last request: 24.353108 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '90ddd711db628accf56f1799a36c2c05') in 0.066035 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 32
-========================================================================
-Received Import Request.
-  Time since last request: 181.880467 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f08f9bc217a4079c078c0a7ad5ef03cd') in 0.111357 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 32
-========================================================================
-Received Import Request.
-  Time since last request: 1648.701742 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '516044a5a6ed9411c2aa9d2d617f17ae') in 0.117461 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 40
-========================================================================
-Received Import Request.
-  Time since last request: 54.623593 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e94c65c646e4b5a67b5b227d670c9189') in 0.138605 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 40
-========================================================================
-Received Import Request.
-  Time since last request: 775.191005 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e92dea10558cbb17b7e2b9125dc2183d') in 0.102489 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 40
-========================================================================
-Received Import Request.
-  Time since last request: 533.211672 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2cdb5de78373a555ef87c99c928d4381') in 0.132599 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 40
-========================================================================
-Received Import Request.
-  Time since last request: 89.396093 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4d85d9a9d4b19eda4ba92518233b1f77') in 0.130231 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 40
-========================================================================
-Received Import Request.
-  Time since last request: 343.467593 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9f8cef63e8f5dd7edd5ecce595e5c7ab') in 0.073050 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 40
-========================================================================
-Received Import Request.
-  Time since last request: 114.979925 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2fdc66a909f98d674ef70a8cf6f086f2') in 0.137428 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 40
-========================================================================
-Received Import Request.
-  Time since last request: 10.978591 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '69d57d95b62e633b4b293297d32ea057') in 0.074015 seconds
+Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0468da7a0874bd882aaaf15da0ed01e1') in 0.250615 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 41
 ========================================================================
 Received Import Request.
-  Time since last request: 562.522259 seconds.
+  Time since last request: 14.353212 seconds.
   path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
   artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bd6bf3feae035cc64f8857f6f510c607') in 0.138588 seconds
+Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4071af3039a8f94c119d7bb6cc4c847d') in 0.056195 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 41
 ========================================================================
 Received Import Request.
-  Time since last request: 18.871419 seconds.
+  Time since last request: 21.326246 seconds.
   path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
   artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bbcccc54956e566d8721d5d5428b48b7') in 0.072814 seconds
+Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'eab044408d17c01d1d78906b6d0be4f6') in 0.147224 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 41
-========================================================================
-Received Import Request.
-  Time since last request: 396.345415 seconds.
-  path: Assets/Prefabs/Fish.prefab
-  artifactKey: Guid(d631307c492cc14408a1df849ef05647) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Fish.prefab using Guid(d631307c492cc14408a1df849ef05647) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '64f704dbb78b2a3f81d3167d30ea905a') in 0.093207 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 94
-========================================================================
-Received Import Request.
-  Time since last request: 1.727731 seconds.
-  path: Assets/Prefabs/Objects/Baby_Itself.prefab
-  artifactKey: Guid(cfa07ee2501252847adc33f59af00864) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/Baby_Itself.prefab using Guid(cfa07ee2501252847adc33f59af00864) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4da933cde0fb24a00b8a1277c031eba0') in 0.054407 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 112
-========================================================================
-Received Import Request.
-  Time since last request: 0.004211 seconds.
-  path: Assets/Prefabs/Objects/GullAttack.prefab
-  artifactKey: Guid(7bf4ea36c15d11d488149d902e1e2e13) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/GullAttack.prefab using Guid(7bf4ea36c15d11d488149d902e1e2e13) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd9ba76967bef72fa19f19800dbe842c4') in 0.034522 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 42
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Prefabs/Objects/Crab.prefab
-  artifactKey: Guid(a3a679bc8cf93a74ca78aad41882e4e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/Crab.prefab using Guid(a3a679bc8cf93a74ca78aad41882e4e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c12f41307e096d298696422d0cb3a2da') in 0.029585 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 88
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Prefabs/Objects/TrampolineT.prefab
-  artifactKey: Guid(4c5f2c5b9b9b0184184d82b427a05432) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/TrampolineT.prefab using Guid(4c5f2c5b9b9b0184184d82b427a05432) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e30039cb34875a73576a2b722329e08d') in 0.024179 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/Prefabs/Objects/Trampoline.prefab
-  artifactKey: Guid(93f977f0fc5a7d04386450428bee7ee0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/Trampoline.prefab using Guid(93f977f0fc5a7d04386450428bee7ee0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4d337737e900e59422760e541b2e5c18') in 0.043377 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 3.216264 seconds.
-  path: Assets/Prefabs/Objects/Level2
-  artifactKey: Guid(6c95f4994f7907d44849a69cd3a2a862) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/Level2 using Guid(6c95f4994f7907d44849a69cd3a2a862) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4fe72e8d677c4988403dc04e52049e1c') in 0.000836 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 0.128676 seconds.
-  path: Assets/Prefabs/Objects/Level2/Baloon.prefab
-  artifactKey: Guid(dd838007a38633a48b210f4cbb8f2298) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/Level2/Baloon.prefab using Guid(dd838007a38633a48b210f4cbb8f2298) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '996edf9745deb00d6d61c9302266ce56') in 0.028377 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 23
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Prefabs/Objects/Level2/BaloonFly Variant.prefab
-  artifactKey: Guid(6b804704a4c942d4eae32a5b0c112f93) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/Level2/BaloonFly Variant.prefab using Guid(6b804704a4c942d4eae32a5b0c112f93) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a41644bd5d391b9dac8d3aeed0bbb7f6') in 0.020188 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 39
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Prefabs/Objects/Level2/BatutThingV2 Variant.prefab
-  artifactKey: Guid(38bbcf6971ebf9c428fe03ca98abddf8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/Level2/BatutThingV2 Variant.prefab using Guid(38bbcf6971ebf9c428fe03ca98abddf8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3313f88a770d630db804cd9269fd0918') in 0.020362 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 96
-========================================================================
-Received Import Request.
-  Time since last request: 0.000074 seconds.
-  path: Assets/Prefabs/Objects/Level2/SpawnBaloon.prefab
-  artifactKey: Guid(9ef3caf62a7136c48997d0d179f59b75) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/Level2/SpawnBaloon.prefab using Guid(9ef3caf62a7136c48997d0d179f59b75) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0fd9087d5d94fbab5cc58ad2bf52acc8') in 0.078885 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 49
-========================================================================
-Received Import Request.
-  Time since last request: 3.666205 seconds.
-  path: Assets/Prefabs/Objects/Level2/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/Level2/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd9dfe99bbd9d4eff608e370b97ea9a57') in 0.018426 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 60.628713 seconds.
-  path: Assets/Prefabs/Objects/Level2/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/Level2/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8d81543fe79374986ebacc5186031add') in 0.020889 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 2.595611 seconds.
-  path: Assets/Prefabs/Objects/Level2/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/Level2/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1fd4a3cac0bcc14de3d7c064fc8229c0') in 0.016345 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 4.230660 seconds.
-  path: Assets/Prefabs/Objects/Level2/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/Level2/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '02d2adffb973b93198d26999a9882e1a') in 0.020262 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 2.213558 seconds.
-  path: Assets/Prefabs/Objects/Level2/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/Level2/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd16706746f081ef0e25b2c53567e0bcd') in 0.016938 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 3.039645 seconds.
-  path: Assets/Prefabs/Objects/Level2/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/Level2/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '39968101d37bed031304bfdbce49abcd') in 0.019312 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 11.995629 seconds.
-  path: Assets/Prefabs/Objects/Level2/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Objects/Level2/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '17d566e03a5c9e20be64a006c0b0fc1a') in 0.019505 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 172.013406 seconds.
-  path: Assets/Prefabs/LEVEL 1
-  artifactKey: Guid(3cad86267e150334ab00606fb4a911e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 1 using Guid(3cad86267e150334ab00606fb4a911e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '60a6ec7dece5be8642f563633eb8d2c5') in 0.000711 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 0.814108 seconds.
-  path: Assets/Prefabs/AudioPrefab
-  artifactKey: Guid(dcd7ee6adf3aad741937a7d7370291d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/AudioPrefab using Guid(dcd7ee6adf3aad741937a7d7370291d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '340436a646c5fd5ed72f6eb416fa670e') in 0.000675 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 9.639859 seconds.
-  path: Assets/Prefabs/LEVEL 2
-  artifactKey: Guid(5e90013c580d5c949b68a3ea5188c4ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2 using Guid(5e90013c580d5c949b68a3ea5188c4ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9e63848366daf605899d9f4294e936f8') in 0.000589 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 3.465469 seconds.
-  path: Assets/Prefabs/LEVEL 1/Objects
-  artifactKey: Guid(6ae0b4390008c7749814602d78642cfb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 1/Objects using Guid(6ae0b4390008c7749814602d78642cfb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ed25741a936b2a44ac9d353279cda01c') in 0.000538 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 11.107650 seconds.
-  path: Assets/Prefabs/LEVEL 2/Objects
-  artifactKey: Guid(6c95f4994f7907d44849a69cd3a2a862) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/Objects using Guid(6c95f4994f7907d44849a69cd3a2a862) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '432552aec77e6df2d69309110f9e6375') in 0.000587 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 10.265486 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC
-  artifactKey: Guid(70280315da82f0f4185d4539d8639bb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC using Guid(70280315da82f0f4185d4539d8639bb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a1de3e3f9595df6acbe28b826fe2c0f3') in 0.000597 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 115.383398 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dbd395c0415b5e32dd9382abfa8dda97') in 0.022502 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 5.479389 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c026f667f35ab59db3ac34193b261133') in 0.019634 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 9.508421 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0f0099b0fb9b7678b5ada751dc6bde5e') in 0.022719 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 6.893600 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5748593d63a8f2c1a116203ed83c0fc6') in 0.020745 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 3.442077 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '19b781fdd707eb5b7e50a96694ea62ed') in 0.019911 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 3.848546 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5983f48c8e03371abae4698d79624732') in 0.020023 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 47.262183 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects
-  artifactKey: Guid(70280315da82f0f4185d4539d8639bb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects using Guid(70280315da82f0f4185d4539d8639bb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '08cfa7f9873f34c03cdf57cd600b6d0b') in 0.000687 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 12.364755 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Spears.png
-  artifactKey: Guid(793c7dc25927e7640bbc4d00a39c0648) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Spears.png using Guid(793c7dc25927e7640bbc4d00a39c0648) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3af79baf13cb53065cc1e1165ee54ccc') in 0.018951 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 6.178888 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Spears.png
-  artifactKey: Guid(793c7dc25927e7640bbc4d00a39c0648) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Spears.png using Guid(793c7dc25927e7640bbc4d00a39c0648) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'db84dca37c6aca5383de21c097dda3eb') in 0.010808 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 2.575572 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Spears.png
-  artifactKey: Guid(793c7dc25927e7640bbc4d00a39c0648) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Spears.png using Guid(793c7dc25927e7640bbc4d00a39c0648) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c48eec565b22fd3a4e1f0fcf9289cc1a') in 0.007127 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time since last request: 32.344117 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Spears.png
-  artifactKey: Guid(793c7dc25927e7640bbc4d00a39c0648) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Spears.png using Guid(793c7dc25927e7640bbc4d00a39c0648) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '561c1b45fddc26893df1250de5378600') in 0.027812 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time since last request: 72.860710 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f4875ceb68dfd57b91547e4ea9011d15') in 0.011442 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 4.058483 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b3c11c5320a0c4ec850fddf3653fdc61') in 0.017569 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 9.976214 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b7c4b09953dd319a0d8d12ee95ac69bb') in 0.017000 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 4.473379 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3f475dbd376adfb7890c953c30906b0b') in 0.019314 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 4.268755 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '57d61f9a88aed37c5d646b1bcbb51efa') in 0.019990 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 3.854798 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '41bbfda7d78ec6b7eaf67be378a6a165') in 0.018358 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 1.413483 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4b4e4577ef4090916ddf55c8d5633df2') in 0.019583 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 3.860404 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2fb6ead05f3d828351ca4ffe3d2b111e') in 0.020721 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 19.114803 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '01d55c8d0f6ab855b7ea80a2633083f2') in 0.019107 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162
-========================================================================
-Received Import Request.
-  Time since last request: 5.639904 seconds.
-  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab
-  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3e2ccfaabb07aec50880abe081ca8cf9') in 0.019993 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 162

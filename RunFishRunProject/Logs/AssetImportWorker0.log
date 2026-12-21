@@ -1,6 +1,6 @@
 Using pre-set license
 Built from '2022.3/staging' branch; Version is '2022.3.30f1 (70558241b701) revision 7361922'; Using compiler version '192829333'; Build Type 'Release'
-OS: 'Windows 11  (10.0.26300) 64bit CoreSingleLanguage' Language: 'ru' Physical Memory: 16168 MB
+OS: 'Windows 11  (10.0.26300) 64bit Professional' Language: 'ru' Physical Memory: 15581 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
 
 COMMAND LINE ARGUMENTS:
@@ -11,13 +11,13 @@ C:\Program Files\Unity\Hub\Editor\2022.3.30f1\Editor\Unity.exe
 -name
 AssetImportWorker0
 -projectPath
-C:/Users/holya/Documents/GitHub/RunFishRun/RunFishRunProject
+C:/Users/Miguel/Documents/GitHub/RunFishRun/RunFishRunProject
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-54065
-Successfully changed project path to: C:/Users/holya/Documents/GitHub/RunFishRun/RunFishRunProject
-C:/Users/holya/Documents/GitHub/RunFishRun/RunFishRunProject
+62423
+Successfully changed project path to: C:/Users/Miguel/Documents/GitHub/RunFishRun/RunFishRunProject
+C:/Users/Miguel/Documents/GitHub/RunFishRun/RunFishRunProject
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-bucket-allocator-granularity=16"
     "memorysetup-bucket-allocator-bucket-count=8"
@@ -49,67 +49,70 @@ C:/Users/holya/Documents/GitHub/RunFishRun/RunFishRunProject
     "memorysetup-temp-allocator-size-cloud-worker=32768"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [19612] Host "[IP] 172.19.0.1 [Port] 0 [Flags] 2 [Guid] 3293553581 [EditorId] 3293553581 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-13TATN6K) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+Player connection [22472] Host "[IP] 192.168.178.123 [Port] 0 [Flags] 2 [Guid] 1950554975 [EditorId] 1950554975 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-FV6FI5A) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
 
-Player connection [19612] Host "[IP] 172.19.0.1 [Port] 0 [Flags] 2 [Guid] 3293553581 [EditorId] 3293553581 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-13TATN6K) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [22472] Host "[IP] 192.168.178.123 [Port] 0 [Flags] 2 [Guid] 1950554975 [EditorId] 1950554975 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-FV6FI5A) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
 
 [Physics::Module] Initialized MultithreadedJobDispatcher with 15 workers.
-Refreshing native plugins compatible for Editor in 26.55 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 31.87 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2022.3.30f1 (70558241b701)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.30f1/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/holya/Documents/GitHub/RunFishRun/RunFishRunProject/Assets
+[Subsystems] Discovering subsystems at path C:/Users/Miguel/Documents/GitHub/RunFishRun/RunFishRunProject/Assets
 GfxDevice: creating device client; threaded=0; jobified=0
 Direct3D:
     Version:  Direct3D 11.0 [level 11.1]
-    Renderer: NVIDIA GeForce RTX 2060 (ID=0x1f15)
+    Renderer: NVIDIA GeForce RTX 4050 Laptop GPU (ID=0x28a1)
     Vendor:   NVIDIA
-    VRAM:     5955 MB
-    Driver:   32.0.16.2147
+    VRAM:     5920 MB
+    Driver:   32.0.15.9174
 Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.30f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.30f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.30f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56960
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56568
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.30f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.30f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.30f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.022796 seconds.
-- Loaded All Assemblies, in  0.476 seconds
+Registered in 0.024825 seconds.
+- Loaded All Assemblies, in  0.652 seconds
 Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 586 ms
 Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.370 seconds
-Domain Reload Profiling: 841ms
-	BeginReloadAssembly (136ms)
+- Finished resetting the current domain, in  1.128 seconds
+Domain Reload Profiling: 1776ms
+	BeginReloadAssembly (198ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (43ms)
-	RebuildNativeTypeToScriptingClass (14ms)
-	initialDomainReloadingComplete (96ms)
-	LoadAllAssembliesAndSetupDomain (183ms)
-		LoadAssemblies (132ms)
+		CreateAndSetChildDomain (2ms)
+	RebuildCommonClasses (59ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (118ms)
+	LoadAllAssembliesAndSetupDomain (254ms)
+		LoadAssemblies (194ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (180ms)
-			TypeCache.Refresh (178ms)
-				TypeCache.ScanAssembly (162ms)
-			ScanForSourceGeneratedMonoScriptInfo (0ms)
-			ResolveRequiredComponents (0ms)
-	FinalizeReload (370ms)
+		AnalyzeDomain (249ms)
+			TypeCache.Refresh (246ms)
+				TypeCache.ScanAssembly (225ms)
+			ScanForSourceGeneratedMonoScriptInfo (1ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (1129ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (296ms)
+		SetupLoadedEditorAssemblies (1039ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (17ms)
-			SetLoadedEditorAssemblies (7ms)
+			InitializePlatformSupportModulesInManaged (764ms)
+			SetLoadedEditorAssemblies (6ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (4ms)
-			ProcessInitializeOnLoadAttributes (201ms)
-			ProcessInitializeOnLoadMethodAttributes (68ms)
+			BeforeProcessingInitializeOnLoad (3ms)
+			ProcessInitializeOnLoadAttributes (182ms)
+			ProcessInitializeOnLoadMethodAttributes (83ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -117,56 +120,57 @@ Domain Reload Profiling: 841ms
 ========================================================================
 Worker process is ready to serve import requests
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  1.084 seconds
-Refreshing native plugins compatible for Editor in 16.65 ms, found 4 plugins.
+- Loaded All Assemblies, in  1.300 seconds
+Refreshing native plugins compatible for Editor in 17.50 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
+Native extension for Android target not found
 Native extension for WebGL target not found
 Package Manager log level set to [2]
 [Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.268 seconds
-Domain Reload Profiling: 2343ms
-	BeginReloadAssembly (188ms)
+- Finished resetting the current domain, in  1.294 seconds
+Domain Reload Profiling: 2586ms
+	BeginReloadAssembly (271ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (7ms)
+		DisableScriptedObjects (9ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (22ms)
-	RebuildCommonClasses (44ms)
-	RebuildNativeTypeToScriptingClass (13ms)
-	initialDomainReloadingComplete (72ms)
-	LoadAllAssembliesAndSetupDomain (757ms)
-		LoadAssemblies (531ms)
+		CreateAndSetChildDomain (47ms)
+	RebuildCommonClasses (51ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (76ms)
+	LoadAllAssembliesAndSetupDomain (877ms)
+		LoadAssemblies (681ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (340ms)
-			TypeCache.Refresh (290ms)
-				TypeCache.ScanAssembly (260ms)
+		AnalyzeDomain (348ms)
+			TypeCache.Refresh (297ms)
+				TypeCache.ScanAssembly (264ms)
 			ScanForSourceGeneratedMonoScriptInfo (36ms)
 			ResolveRequiredComponents (13ms)
-	FinalizeReload (1269ms)
+	FinalizeReload (1295ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (996ms)
+		SetupLoadedEditorAssemblies (1014ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (18ms)
-			SetLoadedEditorAssemblies (6ms)
+			InitializePlatformSupportModulesInManaged (52ms)
+			SetLoadedEditorAssemblies (9ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (152ms)
-			ProcessInitializeOnLoadAttributes (734ms)
-			ProcessInitializeOnLoadMethodAttributes (60ms)
-			AfterProcessingInitializeOnLoad (25ms)
+			BeforeProcessingInitializeOnLoad (141ms)
+			ProcessInitializeOnLoadAttributes (738ms)
+			ProcessInitializeOnLoadMethodAttributes (56ms)
+			AfterProcessingInitializeOnLoad (17ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (12ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.07 seconds
-Refreshing native plugins compatible for Editor in 12.39 ms, found 4 plugins.
+		AwakeInstancesAfterBackupRestoration (11ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.12 seconds
+Refreshing native plugins compatible for Editor in 14.22 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 4248 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 83 unused Assets / (148.2 KB). Loaded Objects now: 4709.
-Memory consumption went from 147.0 MB to 146.8 MB.
-Total: 4.898200 ms (FindLiveObjects: 0.376300 ms CreateObjectMapping: 0.407300 ms MarkObjects: 3.827100 ms  DeleteObjects: 0.286200 ms)
+Unloading 4249 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 82 unused Assets / (110.9 KB). Loaded Objects now: 4713.
+Memory consumption went from 152.2 MB to 152.1 MB.
+Total: 8.506000 ms (FindLiveObjects: 0.674400 ms CreateObjectMapping: 0.235800 ms MarkObjects: 7.359000 ms  DeleteObjects: 0.234300 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
@@ -184,25 +188,162 @@ AssetImportParameters requested are different than current active one (requested
   custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
 Received Import Request.
-  Time since last request: 8175.916309 seconds.
+  Time since last request: 176939.791044 seconds.
+  path: Assets/Prefabs/Fish.prefab
+  artifactKey: Guid(d631307c492cc14408a1df849ef05647) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Fish.prefab using Guid(d631307c492cc14408a1df849ef05647) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '08184f086fb5887bc3e032dac6b21f3d') in 0.201756 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 94
+========================================================================
+Received Import Request.
+  Time since last request: 14.850914 seconds.
+  path: Assets/Sprites/LOCATION 2/Grandpa
+  artifactKey: Guid(7d9dccaab5aa0784195b169dd59585e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/LOCATION 2/Grandpa using Guid(7d9dccaab5aa0784195b169dd59585e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fdf81783a38f7554f881170ded915ed0') in 0.000968 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.074787 seconds.
   path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
   artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0468da7a0874bd882aaaf15da0ed01e1') in 0.250615 seconds
+Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ca4eecf1cab4e515a16f9cf5c3d93e0c') in 0.192909 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 41
 ========================================================================
 Received Import Request.
-  Time since last request: 14.353212 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4071af3039a8f94c119d7bb6cc4c847d') in 0.056195 seconds
+  Time since last request: 13.061100 seconds.
+  path: Assets/Prefabs/LEVEL 2
+  artifactKey: Guid(5e90013c580d5c949b68a3ea5188c4ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/LEVEL 2 using Guid(5e90013c580d5c949b68a3ea5188c4ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f127fbddbfcc5232d7ade9b5ac89f840') in 0.001161 seconds
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 41
+Number of asset objects unloaded after import = 0
 ========================================================================
 Received Import Request.
-  Time since last request: 21.326246 seconds.
-  path: Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png
-  artifactKey: Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/LOCATION 2/Grandpa/Grandpa.png using Guid(6da25b9f49b8a5a4d84e3113bbec0a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'eab044408d17c01d1d78906b6d0be4f6') in 0.147224 seconds
+  Time since last request: 0.717136 seconds.
+  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects
+  artifactKey: Guid(70280315da82f0f4185d4539d8639bb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects using Guid(70280315da82f0f4185d4539d8639bb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4bcdc13091da61c00458004aec367702') in 0.001117 seconds
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 41
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.134322 seconds.
+  path: Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab
+  artifactKey: Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/LEVEL 2/NPC and correlated Objects/Grandpa Body.prefab using Guid(fc3191cf5b968b741bc38e8f527f00b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bcee24854ea916579f37f23b96848ce7') in 0.036533 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 162
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.269 seconds
+Refreshing native plugins compatible for Editor in 19.84 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.760 seconds
+Domain Reload Profiling: 4014ms
+	BeginReloadAssembly (397ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (24ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (99ms)
+	RebuildCommonClasses (88ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (84ms)
+	LoadAllAssembliesAndSetupDomain (662ms)
+		LoadAssemblies (843ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (30ms)
+			TypeCache.Refresh (14ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (2761ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (994ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (57ms)
+			SetLoadedEditorAssemblies (6ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (168ms)
+			ProcessInitializeOnLoadAttributes (682ms)
+			ProcessInitializeOnLoadMethodAttributes (61ms)
+			AfterProcessingInitializeOnLoad (20ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (25ms)
+Refreshing native plugins compatible for Editor in 18.00 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4235 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 43 unused Assets / (110.1 KB). Loaded Objects now: 4789.
+Memory consumption went from 148.5 MB to 148.3 MB.
+Total: 7.388300 ms (FindLiveObjects: 0.931400 ms CreateObjectMapping: 0.246300 ms MarkObjects: 6.044400 ms  DeleteObjects: 0.164500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 186.767066 seconds.
+  path: Assets/Prefabs/LEVEL 2/Objects
+  artifactKey: Guid(6c95f4994f7907d44849a69cd3a2a862) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/LEVEL 2/Objects using Guid(6c95f4994f7907d44849a69cd3a2a862) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '432552aec77e6df2d69309110f9e6375') in 0.005947 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.054301 seconds.
+  path: Assets/Prefabs/LEVEL 2/Objects/Baloon.prefab
+  artifactKey: Guid(dd838007a38633a48b210f4cbb8f2298) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/LEVEL 2/Objects/Baloon.prefab using Guid(dd838007a38633a48b210f4cbb8f2298) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '15d081c4c0a4aa7ae152f3f215bae09c') in 0.159161 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 23
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Prefabs/LEVEL 2/Objects/BatutThing.prefab
+  artifactKey: Guid(dce52fbd0c3916148b264c0e9156a52c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/LEVEL 2/Objects/BatutThing.prefab using Guid(dce52fbd0c3916148b264c0e9156a52c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f0f4c60ba1cce730b9db2d09c65c10ce') in 0.062425 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 49
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Prefabs/LEVEL 2/Objects/DestroyBaloon.prefab
+  artifactKey: Guid(9220b5792174eb24b92f24293cc67e25) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/LEVEL 2/Objects/DestroyBaloon.prefab using Guid(9220b5792174eb24b92f24293cc67e25) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8e4715fe2eadaf3c91f1ba7eef6ecb10') in 0.026736 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Prefabs/LEVEL 2/Objects/BaloonFly Variant.prefab
+  artifactKey: Guid(6b804704a4c942d4eae32a5b0c112f93) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/LEVEL 2/Objects/BaloonFly Variant.prefab using Guid(6b804704a4c942d4eae32a5b0c112f93) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b8265617ea18f41cfddccb47203df143') in 0.034484 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 39
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+TcpMessagingSession - receive error: operation aborted. errorcode: 995, details: ќпераци€ ввода/вывода была прервана из-за завершени€ потока команд или по запросу приложени€.
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

@@ -74,7 +74,7 @@ public class CharacterMovement : Animation
     public bool canJoint;
 
     [Header("Coroutine")]
-    private bool YeldWork = false;
+    public bool YeldWork = false;
     private bool GameOverBool = false;
     private bool SendedGhsot = false;
 
@@ -102,6 +102,8 @@ public class CharacterMovement : Animation
             FirstTimeOnPuddle = false;
         }
     }
+
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.tag == "BaloonDoorFish")
@@ -127,6 +129,13 @@ public class CharacterMovement : Animation
         {
             PlaySounds(audioClips[Random.Range(0, 5)], volume: 0.5f, p1: 0.8f, p2: 1.1f);
             StartCoroutine(GetALeg());
+        }
+        if (collision.tag == "Morgenstern")
+        {
+            //PlaySounds(audioClips[Random.Range(0, 5)], volume: 0.5f, p1: 0.8f, p2: 1.1f);
+
+            YeldWork = true;
+            rb.velocity = Vector2.up * 15 + Vector2.right * 30;
         }
         if (collision.tag == "Gum")
         {
@@ -199,9 +208,11 @@ public class CharacterMovement : Animation
 
     void Update()
     {
+
         //Звуки
         if (isGrounded == true && FirstTimeOnGround == false)
         {
+            YeldWork = false;
             FirstTimeOnGround = true;
             if (FirstTimeOnPuddle == false)
             {

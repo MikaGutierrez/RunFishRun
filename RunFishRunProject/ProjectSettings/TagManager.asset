@@ -30,6 +30,8 @@ TagManager:
   - BaloonDoor
   - BaloonDoorFish
   - BaloonDestroy
+  - Morgenstern
+  - Lever
   layers:
   - Default
   - TransparentFX
@@ -42,7 +44,7 @@ TagManager:
   - CrabChillZone
   - Crab
   - BaloonDoor
-  - 
+  - Lever
   - 
   - 
   - 
