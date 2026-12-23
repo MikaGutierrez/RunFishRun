@@ -151,7 +151,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   postition: {fileID: 6593116557633908762}
-  baloon: {fileID: 7217412704399335683, guid: 6b804704a4c942d4eae32a5b0c112f93, type: 3}
+  baloons:
+  - {fileID: 4543049947939892126, guid: 7b0524b0ebd855b46a7073bcfafeab0b, type: 3}
+  - {fileID: 4543049947939892126, guid: 9971f748e4236934996799594b2afec9, type: 3}
+  - {fileID: 4543049947939892126, guid: e412961e93065bb4e9ba6a02a3b61051, type: 3}
+  - {fileID: 4543049947939892126, guid: 10b765446319d4c42b2ee32756f88a6c, type: 3}
   time: 4
 --- !u!1 &6094117243770963506
 GameObject:

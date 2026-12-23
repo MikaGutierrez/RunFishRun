@@ -6,6 +6,7 @@ public class BaloonString : MonoBehaviour
 {
 
     public GameObject fullBaloon;
+    [SerializeField] private GameObject[] objects;
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
@@ -23,6 +24,26 @@ public class BaloonString : MonoBehaviour
         if (collision.tag == "BaloonDestroy")
         {
             Destroy(fullBaloon);
+            DisableAll();
         }
+    }
+
+
+    public void DisableAll()
+    {
+        foreach (GameObject obj in objects)
+        {
+            if (obj == null) continue;
+
+            Component component = obj.GetComponent(GetType());
+
+            if (component is Behaviour behaviour)
+                behaviour.enabled = false;
+
+            Destroy(obj, 5f);
+        }
+
+        // Удаляем объект со скриптом через 5 секунд
+        Destroy(gameObject, 5f);
     }
 }

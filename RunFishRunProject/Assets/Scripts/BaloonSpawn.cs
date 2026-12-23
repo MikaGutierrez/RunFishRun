@@ -5,7 +5,7 @@ using UnityEngine;
 public class BaloonSpawn : MonoBehaviour
 {
     public Transform postition;
-    public GameObject baloon;
+    public GameObject[] baloons;
     public float time;
 
     private void Start()
@@ -16,7 +16,11 @@ public class BaloonSpawn : MonoBehaviour
     private IEnumerator CantCatch()
     {
         yield return new WaitForSeconds(time);
-        Instantiate(baloon, postition.position, Quaternion.identity);
+
+        int randomIndex = Random.Range(0, baloons.Length);
+
+        Instantiate(baloons[randomIndex], postition.position, Quaternion.identity);
+
         StartCoroutine(CantCatch());
     }
 }
